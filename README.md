@@ -4,7 +4,7 @@ A responsive web dashboard that shows live weather and air quality for any city.
 
 > "Vaan" (வான்) means sky in Tamil.
 
-![VaanAir screenshot](screenshots/preview.png)
+![VaanAir screenshot](/VaanAir.png)
 
 ## Features
 
