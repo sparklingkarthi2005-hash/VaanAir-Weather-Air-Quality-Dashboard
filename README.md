@@ -131,7 +131,6 @@ Open `index.html` in your browser, or use a local server such as the VS Code **L
 
 **Karthikeyan C**
 B.E. Computer Science and Engineering, AAA College of Engineering and Technology
-Built as part of a Web Development internship at InternPe IT Solutions.
 
 ## Acknowledgements
 
